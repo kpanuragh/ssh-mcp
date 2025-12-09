@@ -5,13 +5,13 @@ An MCP (Model Context Protocol) server that provides SSH access with Warp-like t
 ## Installation
 
 ```bash
-npm install -g ssh-mcp
+npm install -g @kpanuragh/ssh-mcp
 ```
 
 Or run directly with npx:
 
 ```bash
-npx ssh-mcp
+npx @kpanuragh/ssh-mcp
 ```
 
 ## Features
@@ -47,19 +47,7 @@ Add to your `claude_desktop_config.json`:
   "mcpServers": {
     "ssh": {
       "command": "npx",
-      "args": ["ssh-mcp"]
-    }
-  }
-}
-```
-
-Or if installed globally:
-
-```json
-{
-  "mcpServers": {
-    "ssh": {
-      "command": "ssh-mcp"
+      "args": ["@kpanuragh/ssh-mcp"]
     }
   }
 }

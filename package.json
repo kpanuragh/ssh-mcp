@@ -1,5 +1,5 @@
 {
-  "name": "ssh-mcp",
+  "name": "@kpanuragh/ssh-mcp",
   "version": "1.0.0",
   "description": "MCP server for SSH access - Warp-like terminal experience",
   "type": "module",
